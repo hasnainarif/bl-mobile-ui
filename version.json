@@ -1,0 +1,7 @@
+{
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://raw.githubusercontent.com/hasnainarif/bl-mobile-ui/main/app-debug.apk",
+  "notes": "JPN CargoDesk v2.4: in-app update fix (public mirror). Settings/data preserved on update.",
+  "releasedAt": "2026-12-28"
+}
