@@ -1,7 +1,1 @@
-{
-    "versionCode":  19,
-    "versionName":  "2.8",
-    "apkUrl":  "https://raw.githubusercontent.com/hasnainarif/bl-mobile-ui/main/app-debug.apk",
-    "notes":  "JPN CargoDesk v2.8: M3 Register poori sheet load virtual scroll, header lock sticky. Settings/data preserved on update.",
-    "releasedAt":  "2026-12-28"
-}
+{"versionCode":22,"versionName":"2.11","apkUrl":"https://raw.githubusercontent.com/hasnainarif/bl-mobile-ui/main/app-debug.apk","notes":"JPN CargoDesk v2.11","releasedAt":"2026-12-31"}
